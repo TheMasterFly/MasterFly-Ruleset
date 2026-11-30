@@ -2608,10 +2608,12 @@
         ],
         "favoredReligion": "Christianity",
         "uniqueName": "Sacrificial Captives",
+		"uniqueText": "Gain increasing rewards as you kill enemy units\n0 kills: Earn [100]% of killed [Military] unit's [Strength] as [Culture]\n20 kills: Gain +1 [Culture] per 10 kills in all cities\n50 kills: Double [Culture] gained from kills",
         "uniques": [
             "Earn [100]% of killed [Military] unit's [Strength] as [Culture]",
 			"[{Land} {Military}] units gain the [Xochimiqui] promotion <hidden from users>",
-			"[+1 Culture] [in capital] <for every [10] [Nextlahualli]>"
+			"[+1 Culture] [in all cities] <for every [10] [Nextlahualli]> <when number of [Nextlahualli] is more than [19]>",
+			"Earn [100]% of killed [Military] unit's [Strength] as [Culture] <when number of [Nextlahualli] is more than [50]>"
         ],
         "cities": [
             "Tenochtitlan",
