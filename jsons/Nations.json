@@ -2609,7 +2609,8 @@
         "favoredReligion": "Christianity",
         "uniqueName": "Sacrificial Captives",
         "uniques": [
-            "Earn [100]% of killed [Military] unit's [Strength] as [Culture]"
+            "Earn [100]% of killed [Military] unit's [Strength] as [Culture]",
+			"[{Land} {Military}] units gain the [Xochimiqui] promotion <hidden from users>"
         ],
         "cities": [
             "Tenochtitlan",
