@@ -619,9 +619,11 @@
     {
         "name": "Garden of Eden",
         "type": "Enhancer",
-        "uniques": ["Comment [Allows the building of [Garden] and [Water Mill] buildings without being next to Fresh Water]",
+        "uniques": ["Comment [Allows the building of [Garden] and [Water Mill] buildings without being next to Fresh Water\nRemoves maintenance costs from [Garden] and [Water Mill] buildings]",
             "May buy [Garden] buildings for [250] [Faith] [in cities following this religion]",
             "May buy [Water Mill] buildings for [300] [Faith] [in cities following this religion]",
+            "[+1 Gold] from every [Garden]",
+            "[+2 Gold] from every [Water Mill]",
             "Only available <after adopting [Reformation]>"]
     },
     {
