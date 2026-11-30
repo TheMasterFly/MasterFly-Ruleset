@@ -2610,7 +2610,8 @@
         "uniqueName": "Sacrificial Captives",
         "uniques": [
             "Earn [100]% of killed [Military] unit's [Strength] as [Culture]",
-			"[{Land} {Military}] units gain the [Xochimiqui] promotion <hidden from users>"
+			"[{Land} {Military}] units gain the [Xochimiqui] promotion <hidden from users>",
+			"[+1 Culture] [in capital] <for every [10] [Nextlahualli]>"
         ],
         "cities": [
             "Tenochtitlan",
