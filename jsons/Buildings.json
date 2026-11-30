@@ -245,7 +245,8 @@
         "production": 1,
         "hurryCostModifier": 25,
         "uniques": [
-            "Must be on [River] <before adopting [Garden of Eden]>"
+            "Must be on [River] <before adopting [Garden of Eden]> <hidden from users>",
+			"Comment [Must be on [River]]"
         ],
         "requiredTech": "The Wheel"
     },
@@ -257,7 +258,8 @@
         "production": 1,
         "uniques": [
             "[+2 Food] from [Lakes] tiles [in this city]",
-            "Must be next to [Fresh water] <before adopting [Garden of Eden]>"
+            "Must be next to [Fresh water] <before adopting [Garden of Eden]> <hidden from users>",
+			"Comment [Must be next to [Fresh water]]"
         ],
         "hurryCostModifier": 25,
         "maintenance": 1,
@@ -819,7 +821,8 @@
         "name": "Garden",
         "uniques": [
             "[+25]% Great Person generation [in this city]",
-            "Must be next to [Fresh water] <before adopting [Garden of Eden]>"
+            "Must be next to [Fresh water] <before adopting [Garden of Eden]> <hidden from users>",
+			"Comment [Must be next to [Fresh water]]"
         ],
         "hurryCostModifier": 25,
         "maintenance": 1,
@@ -835,7 +838,8 @@
 			"Comment [+100% Production when being constructed in cities adjacent to [Desert]]",
             "[+25]% Great Person generation [in this city]",
             "[+2 Faith] from [Oasis] tiles [in this city]",
-            "Must be next to [Fresh water] <before adopting [Garden of Eden]>"
+            "Must be next to [Fresh water] <before adopting [Garden of Eden]> <hidden from users>",
+			"Comment [Must be next to [Fresh water]]"
         ],
         "hurryCostModifier": 25,
         "maintenance": 1,
