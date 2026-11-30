@@ -1693,5 +1693,11 @@
             "[+20]% Strength <within [2] tiles of a [Mountain]> <in [Friendly] tiles>",
 			"Earn [100]% of killed [{Military} {Land}] unit's [Cost] as [Culture] <during a Golden Age>"
         ]
+    },
+    {
+        "name": "Xochimiqui",
+        "uniques": [
+            "Instantly gain [1] [Nextlahualli] <upon defeating a [{Land} {Military}] unit>"
+        ]
     }
 ]
