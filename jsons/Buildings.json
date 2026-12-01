@@ -262,9 +262,9 @@
 			"Comment [Must be next to [Fresh water]]"
         ],
         "hurryCostModifier": 25,
-        "maintenance": 1,
+        "maintenance": 2,
         "percentStatBonus": {
-            "food": 10
+            "food": 15
         },
         "requiredTech": "The Wheel"
     },
