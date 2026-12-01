@@ -2616,7 +2616,7 @@
 			"No damage penalty for wounded units <for [{Land} {Military}] units> <when number of [Nextlahualli] is more than [39]>",
 			"[+1 Culture] [in all cities] <for every [10] [Nextlahualli]> <when number of [Nextlahualli] is more than [79]>",
 			"Triggers victory <when number of [Nextlahualli] is more than [7999]>",
-			"Triggers the following global alert: [The Aztecs have sacrificed 300 units to Huitzilopochtli, god of Sun and War!] <when number of [Nextlahualli] is equal to [1]>"
+			"Gain a free [Aztecs Notification] [in capital] <when number of [Nextlahualli] is equal to [1]>"
         ],
         "cities": [
             "Tenochtitlan",
