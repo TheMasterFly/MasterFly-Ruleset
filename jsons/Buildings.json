@@ -99,15 +99,6 @@
 			"uniques": ["Only available <in cities with a [Public School]> <after adopting [Al-Nubuwwah]>","Destroyed when the city is captured", "Automatically built in all cities where it is buildable",
 						"Unsellable", "Will not be displayed in Civilopedia"]
 	},
-	{
-		"name": "Aztecs Notification",
-		"uniqueTo": "Aztecs",
-		"uniques": ["Will not be displayed in Civilopedia",
-			"Unbuildable",
-			"Cannot be purchased",
-			"Unsellable",
-			"Triggers the following global alert: [The Aztecs have sacrificed 300 units to Huitzilopochtli, god of Sun and War!]"]
-	},
     {
         "name": "Monument",
         "culture": 2,
