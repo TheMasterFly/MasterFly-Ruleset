@@ -2608,13 +2608,15 @@
         ],
         "favoredReligion": "Christianity",
         "uniqueName": "Sacrificial Captives",
-		"uniqueText": "Gain increasing rewards as you kill enemy units\n0 kills: Earn [100]% of killed [Military] unit's [Strength] as [Culture]\n20 kills: Double [Culture] gained from kills, +1 Sight for all Land units\n40 kills: No damage penalty for wounded land military units\n80 kills: Gain +1 [Culture] per 10 kills in all cities\n400 kills: +400% Strength for All units",
+		"uniqueText": "Gain increasing rewards as you kill enemy units\n0 kills: Earn [100]% of killed [Military] unit's [Strength] as [Culture]\n20 kills: Earn [200]% of killed [Military] unit's [Strength] as [Culture], +1 Sight for all Land units\n40 kills: No damage penalty for wounded Land Military units\n80 kills: Earn [400]% of killed [Military] unit's [Strength] as [Culture], +1 Movement to all Land Military units\n160 kills: Gain +1 [Culture] per 10 kills in all cities\n400 kills: +400% Strength for All units",
         "uniques": [
             "Earn [100]% of killed [Military] unit's [Strength] as [Culture]",
 			"[{Land} {Military}] units gain the [Xochimiqui] promotion <hidden from users>",
 			"Earn [100]% of killed [Military] unit's [Strength] as [Culture] <when number of [Nextlahualli] is more than [19]>",
+			"[+1] Sight <for [{Military} {Land}] units> <when number of [Nextlahualli] is more than [19]>",
 			"No damage penalty for wounded units <for [{Land} {Military}] units> <when number of [Nextlahualli] is more than [39]>",
-			"[+1 Culture] [in all cities] <for every [10] [Nextlahualli]> <when number of [Nextlahualli] is more than [79]>",
+			"Earn [400]% of killed [Military] unit's [Strength] as [Culture] <when number of [Nextlahualli] is more than [79]>",
+			"[+1] Movement <for [{Military} {Land}] units> <when number of [Nextlahualli] is more than [79]>",
 			"[+1 Culture] [in all cities] <for every [10] [Nextlahualli]> <when number of [Nextlahualli] is more than [159]>",
 			"[+400]% Strength <when number of [Nextlahualli] is more than [399]>"
         ],
