@@ -2608,12 +2608,15 @@
         ],
         "favoredReligion": "Christianity",
         "uniqueName": "Sacrificial Captives",
-		"uniqueText": "Gain increasing rewards as you kill enemy units\n0 kills: Earn [100]% of killed [Military] unit's [Strength] as [Culture]\n20 kills: Gain +1 [Culture] per 10 kills in all cities\n50 kills: Double [Culture] gained from kills",
+		"uniqueText": "Gain increasing rewards as you kill enemy units\n0 kills: Earn [100]% of killed [Military] unit's [Strength] as [Culture]\n20 kills: Double [Culture] gained from kills\n40 kills: No damage penalty for wounded land military units\n80 kills: Gain +1 [Culture] per 10 kills in all cities",
         "uniques": [
             "Earn [100]% of killed [Military] unit's [Strength] as [Culture]",
 			"[{Land} {Military}] units gain the [Xochimiqui] promotion <hidden from users>",
-			"[+1 Culture] [in all cities] <for every [10] [Nextlahualli]> <when number of [Nextlahualli] is more than [19]>",
-			"Earn [100]% of killed [Military] unit's [Strength] as [Culture] <when number of [Nextlahualli] is more than [50]>"
+			"Earn [100]% of killed [Military] unit's [Strength] as [Culture] <when number of [Nextlahualli] is more than [19]>",
+			"No damage penalty for wounded units <for [{Land} {Military}] units> <when number of [Nextlahualli] is more than [39]>",
+			"[+1 Culture] [in all cities] <for every [10] [Nextlahualli]> <when number of [Nextlahualli] is more than [79]>",
+			"Triggers victory <when number of [Nextlahualli] is more than [7999]>",
+			"Triggers the following global alert: [The Aztecs have sacrificed 300 units to Huitzilopochtli, god of Sun and War!] <when number of [Nextlahualli] is equal to [1]>"
         ],
         "cities": [
             "Tenochtitlan",
