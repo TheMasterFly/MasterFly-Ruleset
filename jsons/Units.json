@@ -78,9 +78,9 @@
         "obsoleteTech": "Civil Service",
         "uniques": ["May upgrade to [Archer] through ruins-like effects",
 			"No defensive terrain bonus",
-			"Can move after attacking",
 			"[-25]% Strength <vs cities> <when attacking>"],
-        "promotions": ["Ignore terrain cost"],
+        "promotions": ["Ignore terrain cost",
+			"Chihou ability"],
 		"upgradesTo": "Chariot Archer",
         "attackSound": "arrow"
     },
