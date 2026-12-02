@@ -1699,5 +1699,11 @@
         "uniques": [
             "Instantly gain [1] [Nextlahualli] <upon defeating a [{Land} {Military}] unit>"
         ]
+    },
+    {
+        "name": "Chihou ability",
+        "uniques": [
+            "Can move after attacking"
+        ]
     }
 ]
