@@ -2620,7 +2620,7 @@
 			"[+1] Movement <for [{Military} {Land}] units> <when number of [Nextlahualli] is more than [79]>",
 			"Earn [400]% of killed [Military] unit's [Strength] as [Culture] <when number of [Nextlahualli] is more than [159]>",
 			"[+1 Culture] [in all cities] <for every [10] [Nextlahualli]> <when number of [Nextlahualli] is more than [159]>",
-			"[+1]% Strength <for every [1] [Nextlahualli]> <when number of [Nextlahualli] is more than [0]>"
+			"[+1]% Strength <for every [1] [Nextlahualli]> <when number of [Nextlahualli] is more than [159]>"
         ],
         "cities": [
             "Tenochtitlan",
