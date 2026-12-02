@@ -1436,7 +1436,7 @@
         "name": "Pictish Courage",
         "uniques": [
             "No movement cost to pillage",
-            "[+15]% Strength <when fighting in [Foreign Land] tiles>"
+            "[+10]% Strength <when fighting in [Foreign Land] tiles>"
         ]
     },
     {
