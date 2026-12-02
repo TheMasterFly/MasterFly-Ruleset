@@ -1108,9 +1108,9 @@
         "uniques": [
             "No damage penalty for wounded units <for [All] units>",
             "[+1 Culture] from every [Fishing Boats]",
-            "[+2 Culture] from every [Atoll]",
-			"[+2 Culture] from every [Kelp Forest]",
-			"[+2 Culture] from every [Hydrothermal Vents]"
+            "[+1 Culture] from every [Atoll]",
+			"[+1 Culture] from every [Kelp Forest]",
+			"[+1 Culture] from every [Hydrothermal Vents]"
         ],
         "cities": [
             "Kyoto",
@@ -1843,13 +1843,9 @@
             130
         ],
         "uniqueName": "The Holy See",
-        "uniqueText": "May choose 1 additional beliefs of any type when [enhancing] a religion\n+1 [Faith] from [Cathedral], [Monastery], [Mosque] and [Pagoda] buildings\nResting point with all City-States following your religion +10",
+        "uniqueText": "May choose 1 additional beliefs of any type when [enhancing] a religion\nResting point with all City-States following your religion +10",
         "uniques": [
             "May choose [1] additional belief(s) of any type when [enhancing] a religion",
-            "[+1 Faith] from all [Cathedral] buildings <hidden from users>",
-			"[+1 Faith] from all [Monastery] buildings <hidden from users>",
-            "[+1 Faith] from all [Mosque] buildings <hidden from users>",
-            "[+1 Faith] from all [Pagoda] buildings <hidden from users>",
             "Resting point for Influence with City-States following this religion [+10]"
         ],
         "cities": [
