@@ -1461,7 +1461,9 @@
     {
         "name": "[Jaguar] ability",
         "uniques": [
-            "Heals [25] damage if it kills a unit"
+            "Heals [25] damage if it kills a unit",
+			"[+33]% Strength <in [Forest] tiles>",
+			"[+33]% Strength <in [Jungle] tiles>"
         ]
     },
     {
