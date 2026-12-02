@@ -1704,6 +1704,8 @@
         "name": "Chihou ability",
         "uniques": [
             "Can move after attacking"
-        ]
+        ],
+	    "outerColor": [200, 175, 0],
+	    "innerColor": [90, 60, 0]
     }
 ]
